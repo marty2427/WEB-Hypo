@@ -13,8 +13,8 @@
  * Sazby každý týden kontroluje naplánovaná úloha „Týdenní aktualizace sazeb hypoték“.
  *
  * Spotřebitelské úvěry (consumer): avg = průměrná sazba nových úvěrů na spotřebu dle ČNB
- * (září 2026: 7,96 %), min = nejnižší běžná nabídka velkých bank (Česká spořitelna od 4,39 %,
- * Air Bank od 4,4 %, Komerční banka od 4,69 %; listopad 2026), max = odhad vyšších nabídek
+ * (říjen 2026: 8,10 %), min = nejnižší běžná nabídka velkých bank (Česká spořitelna od 4,39 %,
+ * Air Bank od 4,4 %, Komerční banka od 4,69 %; prosinec 2026), max = odhad vyšších nabídek
  * (avg + (avg − min)). Splatnost až 10 let.
  */
 window.HYPO_RATES = {
@@ -23,7 +23,7 @@ window.HYPO_RATES = {
   sourceNote:
     "Orientační rozpětí vychází z průměrných nabídkových sazeb českých bank (Swiss Life Hypoindex, listopad 2026). Konkrétní sazba závisí na bance, vaší bonitě a poměru úvěru k hodnotě nemovitosti.",
   defaultFixation: 5,
-  consumer: { updated: "2026-11-16", min: 4.39, avg: 7.96, max: 11.53, maxYears: 10 },
+  consumer: { updated: "2026-12-07", min: 4.39, avg: 8.10, max: 11.81, maxYears: 10 },
   fixations: [
     { years: 3,  ltv80: { min: 5.17, avg: 5.72, max: 6.27 }, ltv90: { min: 5.48, avg: 6.03, max: 6.58 } },
     { years: 5,  ltv80: { min: 5.48, avg: 6.03, max: 6.58 }, ltv90: { min: 5.79, avg: 6.34, max: 6.89 } },
